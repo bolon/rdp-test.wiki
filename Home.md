@@ -19,7 +19,7 @@ Scope of the test
 | 12                | 12                 | 12             | 0                |
 
 ## Test Cases Description
-| Test-case name                                   | Description                                                                                        | Expected result                                                                                          |
+| Test-case id                                   | Description                                                                                        | Expected result                                                                                          |
 |--------------------------------------------------|----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | APITest.test1SigLengthValid                      | Check if the signature generated is in correct length                                              | Signature generated is 128 char length                                                                   |
 | APITest.test2CallSuccess                         | Check if request to API Endpoint is received                                                       | Response code from API : ``0`` (success)                                                                 |
