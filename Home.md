@@ -18,7 +18,11 @@ Scope of the test
 |-------------------|--------------------|----------------|------------------|
 | 12                | 12                 | 12             | 0                |
 
-## Test Cases Description
+## Test Cases 
+### Test-case report
+Generated test report can be found in : [https://cdn.rawgit.com/bolon/rdp-test/e91f7867/Test%20Results%20-%20TestSuite.html](https://cdn.rawgit.com/bolon/rdp-test/e91f7867/Test%20Results%20-%20TestSuite.html)
+
+### Test-case Description
 | Test-case id                                   | Description                                                                                        | Expected result                                                                                          |
 |--------------------------------------------------|----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | APITest.test1SigLengthValid                      | Check if the signature generated is in correct length                                              | Signature generated is 128 char length                                                                   |
