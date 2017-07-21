@@ -38,3 +38,9 @@ Generated test report can be found in : [https://cdn.rawgit.com/bolon/rdp-test/e
 | UITest.test6PaymentFailed                        | Check that payment failed by provide false card number                                             | Notification received : ``response_msg`` : ``failed``, ``response_code`` : ``-1``                        |
 | UITest.test7PaymentSuccess                       | Check that payment is success by provide valid data                                                | Notification received : ``response_msg`` : ``successful``, ``response_code`` : ``0``                     |
 | UITest.test8PaymentResultVerify                       | Check that redirect is come from RDP Server and safe to store the payment result                                                 | Signature in response query is equals with the one that generated manually using response fields             |
+
+## Exit Result
+All test case executed & passed
+
+## Conclusion
+All test cases passed and can be integrated using simple merchant service.
