@@ -14,13 +14,13 @@ Scope of the test
 * Performance test
 
 ## Metrics
-| Test-case planned | Test-case executed | Test-case pass | Test-case failed |
-|-------------------|--------------------|----------------|------------------|
-| 12                | 12                 | 12             | 0                |
+| Test-case planned | Test-case executed | Test-case passed | Test-case failed |
+|-------------------|--------------------|------------------|------------------|
+| 13                | 13                 | 13               | 0                |
 
 ## Test Cases 
 ### Test-case report
-Generated test report can be found in : [https://cdn.rawgit.com/bolon/rdp-test/e91f7867/Test%20Results%20-%20TestSuite.html](https://cdn.rawgit.com/bolon/rdp-test/e91f7867/Test%20Results%20-%20TestSuite.html)
+Generated test report can be found in : [https://cdn.rawgit.com/bolon/rdp-test/e91f7867/Test%20Results%20-%20TestSuite.html](https://cdn.rawgit.com/bolon/rdp-test/2d818f8d/Test%20Results%20-%20TestSuite.html)
 
 ### Test-case Description
 | Test-case id                                   | Description                                                                                        | Expected result                                                                                          |
@@ -37,3 +37,4 @@ Generated test report can be found in : [https://cdn.rawgit.com/bolon/rdp-test/e
 | UITest.test5CheckAtLeast3CharCCV                 | Check that CCV is minimum in 3 character by provide 2 character CCV                                | Error notification shown                                                                                 |
 | UITest.test6PaymentFailed                        | Check that payment failed by provide false card number                                             | Notification received : ``response_msg`` : ``failed``, ``response_code`` : ``-1``                        |
 | UITest.test7PaymentSuccess                       | Check that payment is success by provide valid data                                                | Notification received : ``response_msg`` : ``successful``, ``response_code`` : ``0``                     |
+| UITest.test8PaymentResultVerify                       | Check that redirect is come from RDP Server and safe to store the payment result                                                 | Signature in response query is equals with the one that generated manually using response fields             |
